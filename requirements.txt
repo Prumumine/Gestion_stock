@@ -1,0 +1,19 @@
+﻿# Interface graphique moderne
+ttkbootstrap==1.20.3
+pillow==12.2.0
+
+# Base de donnees PostgreSQL
+psycopg2-binary==2.9.12
+SQLAlchemy>=2.0,<3.0
+alembic>=1.13,<2.0
+
+# Authentification et securite
+argon2-cffi>=23.1,<24.0
+
+# Validation et configuration
+pydantic>=2.7,<3.0
+python-dotenv==1.2.2
+
+# Donnees et visualisation
+matplotlib>=3.8,<4.0
+requests>=2.32,<3.0
